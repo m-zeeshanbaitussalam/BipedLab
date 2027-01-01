@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bipedlab"
+version = "1.0.0"
+description = "Zero-dependency humanoid robotics toolkit: planar/3D leg FK/IK, actuator config validator, PD torque-limit & thermal simulator, and gait phase generator."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Muhammad Zeeshan", email = "m-zeeshanbaitussalam@users.noreply.github.com" }]
+keywords = ["humanoid", "robotics", "kinematics", "ik", "gait", "actuators", "can-bus", "simulation"]
+
+[project.scripts]
+bipedlab = "bipedlab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bipedlab*"]
